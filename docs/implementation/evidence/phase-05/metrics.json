@@ -1,0 +1,114 @@
+{
+  "run_id": "p05-local-20261201",
+  "environment": "macOS 26.7.3 arm64, Terraform 1.14.6, AWS provider 6.74.0, kind v1.37.0",
+  "metrics": [
+    {
+      "name": "terraform_validation",
+      "unit": "checks",
+      "value": 1,
+      "denominator": 1,
+      "mode": "local Terraform",
+      "baseline": null,
+      "candidate": 1,
+      "workload": "staging release verification",
+      "source": "manifest.md",
+      "reason": null
+    },
+    {
+      "name": "terraform_mock_plan",
+      "unit": "plans",
+      "value": 1,
+      "denominator": 1,
+      "mode": "mock AWS provider",
+      "baseline": null,
+      "candidate": 1,
+      "workload": "staging release verification",
+      "source": "manifest.md",
+      "reason": null
+    },
+    {
+      "name": "terraform_assertions",
+      "unit": "assertions",
+      "value": 4,
+      "denominator": 4,
+      "mode": "mock AWS provider",
+      "baseline": null,
+      "candidate": 4,
+      "workload": "staging release verification",
+      "source": "manifest.md",
+      "reason": null
+    },
+    {
+      "name": "k8s_objects_validated",
+      "unit": "objects",
+      "value": 7,
+      "denominator": 7,
+      "mode": "kind server dry run",
+      "baseline": null,
+      "candidate": 7,
+      "workload": "staging release verification",
+      "source": "manifest.md",
+      "reason": null
+    },
+    {
+      "name": "release_fixture_tests",
+      "unit": "tests",
+      "value": 3,
+      "denominator": 3,
+      "mode": "mock shell commands",
+      "baseline": null,
+      "candidate": 3,
+      "workload": "staging release verification",
+      "source": "manifest.md",
+      "reason": null
+    },
+    {
+      "name": "aws_rollouts",
+      "unit": "rollouts",
+      "value": null,
+      "denominator": null,
+      "mode": "AWS staging",
+      "baseline": null,
+      "candidate": null,
+      "workload": "staging release verification",
+      "source": "manifest.md",
+      "reason": "Approved AWS account, target and budget unavailable"
+    },
+    {
+      "name": "aws_recovery",
+      "unit": "seconds",
+      "value": null,
+      "denominator": null,
+      "mode": "AWS staging",
+      "baseline": null,
+      "candidate": null,
+      "workload": "staging release verification",
+      "source": "manifest.md",
+      "reason": "Approved AWS account, target and budget unavailable"
+    },
+    {
+      "name": "aws_work_lost",
+      "unit": "jobs",
+      "value": null,
+      "denominator": null,
+      "mode": "AWS staging",
+      "baseline": null,
+      "candidate": null,
+      "workload": "staging release verification",
+      "source": "manifest.md",
+      "reason": "Approved AWS account, target and budget unavailable"
+    },
+    {
+      "name": "aws_cost",
+      "unit": "USD",
+      "value": null,
+      "denominator": null,
+      "mode": "AWS staging",
+      "baseline": null,
+      "candidate": null,
+      "workload": "staging release verification",
+      "source": "manifest.md",
+      "reason": "Approved AWS account, target and budget unavailable"
+    }
+  ]
+}
