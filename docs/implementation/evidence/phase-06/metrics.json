@@ -253,6 +253,18 @@
       "mode": "local Kubernetes kind, synthetic tools and provider",
       "source": "kubernetes.json",
       "reason": null
+    },
+    {
+      "name": "github_ci_jobs",
+      "value": 4,
+      "unit": "jobs",
+      "denominator": 4,
+      "baseline": null,
+      "candidate": 4,
+      "workload": "feature push at 0c6a83f",
+      "mode": "GitHub Actions push on feature branch",
+      "source": "github-ci.json",
+      "reason": null
     }
   ]
 }

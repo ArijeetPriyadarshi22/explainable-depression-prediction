@@ -16,3 +16,4 @@ actionlint .github/workflows/ci.yml
 - [OpenTelemetry result](telemetry.json) records decoded OTLP protobuf spans and metric points after actual HTTP exports. Both API and worker operations exercised normal and forced-error outcomes. Export payloads stay local. The staging cluster's exporter is optional and its in-cluster export was not measured.
 - [Normalized metrics](metrics.json) link observations to their run mode and denominator.
 - [Workflow](../../../../.github/workflows/ci.yml) defines integration, image and Kubernetes validation jobs. Local commands exercise those categories. Remote workflow outcomes and required branch rules require separate evidence.
+- The released feature revision later passed four of four [GitHub Actions jobs](../phase-06/github-ci.json). Branch enforcement was checked independently.

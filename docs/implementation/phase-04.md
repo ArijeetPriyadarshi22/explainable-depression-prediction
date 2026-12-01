@@ -29,4 +29,4 @@ Z (Action): Built two images, an ordered Kubernetes staging overlay, CI checks a
 
 CV bullet: Containerized a FastAPI and LangGraph service and verified a two-deployment Kubernetes rollout, seven namespace RBAC checks and redacted OpenTelemetry locally.
 
-Status: Verified in kind and a local OTLP receiver. GitHub CI runs and cloud staging require separate results.
+Status: Verified in kind and a local OTLP receiver. The feature revision later passed all four [GitHub Actions jobs](evidence/phase-06/github-ci.json). Cloud staging remains unverified.

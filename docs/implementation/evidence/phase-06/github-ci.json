@@ -1,0 +1,38 @@
+{
+  "run_id": 46749428251,
+  "source_revision": "0c6a83f41c0bcb0b178c7552763c9861875b0637",
+  "mode": "GitHub Actions push on feature branch",
+  "url": "https://github.com/ArijeetPriyadarshi22/explainable-depression-prediction/actions/runs/46749428251",
+  "conclusion": "success",
+  "completed_at": "2026-12-01T21:32:15Z",
+  "jobs": [
+    {
+      "name": "manifests",
+      "conclusion": "success",
+      "started_at": "2026-12-01T21:29:36Z",
+      "completed_at": "2026-12-01T21:30:56Z",
+      "html_url": "https://github.com/ArijeetPriyadarshi22/explainable-depression-prediction/actions/runs/46749428251/job/143008112960"
+    },
+    {
+      "name": "images (api)",
+      "conclusion": "success",
+      "started_at": "2026-12-01T21:29:38Z",
+      "completed_at": "2026-12-01T21:30:36Z",
+      "html_url": "https://github.com/ArijeetPriyadarshi22/explainable-depression-prediction/actions/runs/46749428251/job/143008113351"
+    },
+    {
+      "name": "images (worker)",
+      "conclusion": "success",
+      "started_at": "2026-12-01T21:29:43Z",
+      "completed_at": "2026-12-01T21:31:18Z",
+      "html_url": "https://github.com/ArijeetPriyadarshi22/explainable-depression-prediction/actions/runs/46749428251/job/143008113367"
+    },
+    {
+      "name": "integration",
+      "conclusion": "success",
+      "started_at": "2026-12-01T21:29:36Z",
+      "completed_at": "2026-12-01T21:32:15Z",
+      "html_url": "https://github.com/ArijeetPriyadarshi22/explainable-depression-prediction/actions/runs/46749428251/job/143008113576"
+    }
+  ]
+}

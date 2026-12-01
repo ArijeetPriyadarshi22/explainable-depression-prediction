@@ -160,15 +160,15 @@
     },
     {
       "name": "remote_ci_checks",
-      "value": null,
-      "unit": "checks",
-      "denominator": null,
+      "value": 4,
+      "unit": "jobs",
+      "denominator": 4,
       "baseline": null,
-      "candidate": null,
-      "workload": "verification",
-      "source": "../../phase-04.md",
-      "mode": "GitHub Actions",
-      "reason": "Feature branch not yet pushed at phase boundary"
+      "candidate": 4,
+      "workload": "feature push at 0c6a83f",
+      "source": "../phase-06/github-ci.json",
+      "mode": "GitHub Actions push on feature branch",
+      "reason": null
     }
   ]
 }

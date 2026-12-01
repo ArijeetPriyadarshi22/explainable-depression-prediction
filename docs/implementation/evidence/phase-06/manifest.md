@@ -10,3 +10,4 @@ Run `p06-local-20261201` on macOS 26.7.3 arm64, Python 3.11.9, PostgreSQL 17.12,
 - The rebuilt images were loaded into kind and deployed in a fresh disposable namespace. `python scripts/verify_local_k8s.py --context kind-xai-stage` produced [final rollout evidence](kubernetes.json).
 - Phase 0 and Phase 3 live evidence remains tied to the reports and is reused. No fresh paid calls occurred in this phase.
 - [Normalized metrics](metrics.json), [release review](../../phase-06.md), and [implementation index](../../index.md).
+- GitHub Actions reported four successful jobs for source revision `0c6a83f`. The [sanitized job summary](github-ci.json) supports the remote result. Subsequent commits contain only evidence and prose.
