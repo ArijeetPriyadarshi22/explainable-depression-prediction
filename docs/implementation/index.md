@@ -1,0 +1,10 @@
+# Depression XAI engineering evidence
+
+| Original claim | Phase owner | Status | Strongest evidence |
+| --- | --- | --- | --- |
+| Python prototype, bounded ReAct and four MCP tools | 0 | Existing prototype, scope measured in Phase 0 | [Baseline report](phase-00.md) |
+| Project Codex guidance, reusable skills and reviewed work | 1 | Pending | Phase 1 |
+| Explanation ratings and Gemini-backed Agentic XAI versus MentaLLaMA | 0 | Historical counts reported, final input verification blocked | [Baseline report](phase-00.md#study-provenance) |
+| FastAPI, LangGraph and durable PostgreSQL execution | 2 | Pending | Phase 2 |
+| Coordinator, specialists, verifier and paired benchmark | 3 | Pending | Phase 3 |
+| Containers, Kubernetes, CI, telemetry and AWS recovery | 4–5 | Pending | Phases 4–5 |

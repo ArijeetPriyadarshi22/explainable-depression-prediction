@@ -1,0 +1,235 @@
+{
+  "mode": "live Gemini + local stdio MCP",
+  "model": "gemini-3.1-flash-lite",
+  "fixture_version": 1,
+  "warmups": 0,
+  "attempt_limit": 12,
+  "reservation_limit": 8000,
+  "max_output": 192,
+  "cases": [
+    {
+      "id": "live-word",
+      "completed": true,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "model_attempts": 3,
+      "latency_ms": 25579.901,
+      "error_type": null,
+      "evidence": {
+        "tool_evidence_groups": 1,
+        "literal_matches": 1
+      },
+      "calls": [
+        {
+          "reserved_tokens": 549,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 357,
+            "candidatesTokenCount": 39,
+            "totalTokenCount": 396,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 357
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 694,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 502,
+            "candidatesTokenCount": 42,
+            "totalTokenCount": 544,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 502
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 636,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 444,
+            "candidatesTokenCount": 155,
+            "totalTokenCount": 599,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 444
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "id": "live-theme",
+      "completed": true,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "model_attempts": 3,
+      "latency_ms": 14743.387,
+      "error_type": null,
+      "evidence": {
+        "tool_evidence_groups": 1,
+        "literal_matches": 0
+      },
+      "calls": [
+        {
+          "reserved_tokens": 552,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 360,
+            "candidatesTokenCount": 39,
+            "totalTokenCount": 399,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 360
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 585,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 393,
+            "candidatesTokenCount": 43,
+            "totalTokenCount": 436,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 393
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 901,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 709,
+            "candidatesTokenCount": 172,
+            "totalTokenCount": 881,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 709
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "id": "live-change",
+      "completed": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "tool_attempts": 3,
+      "model_attempts": 5,
+      "latency_ms": 43568.302,
+      "error_type": "ExceptionGroup",
+      "evidence": {
+        "tool_evidence_groups": 2,
+        "literal_matches": 0
+      },
+      "calls": [
+        {
+          "reserved_tokens": 551,
+          "status": "generateContent transport or response failure",
+          "usage": null,
+          "model_version": null
+        },
+        {
+          "reserved_tokens": 550,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 358,
+            "candidatesTokenCount": 51,
+            "totalTokenCount": 409,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 358
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 586,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 394,
+            "candidatesTokenCount": 49,
+            "totalTokenCount": 443,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 394
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 682,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 490,
+            "candidatesTokenCount": 49,
+            "totalTokenCount": 539,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 490
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 1057,
+          "status": "MAX_TOKENS",
+          "usage": {
+            "promptTokenCount": 865,
+            "candidatesTokenCount": 188,
+            "totalTokenCount": 1053,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 865
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ]
+    }
+  ]
+}

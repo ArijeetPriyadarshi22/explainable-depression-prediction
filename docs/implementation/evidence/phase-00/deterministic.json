@@ -1,0 +1,330 @@
+{
+  "mode": "offline deterministic fallback + fixture tools",
+  "fixture_version": 1,
+  "order": "fixed",
+  "warmups": 0,
+  "cases": [
+    {
+      "id": "v1-0-0",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 1616.3869580050232
+    },
+    {
+      "id": "v1-0-1",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.0501670001540333
+    },
+    {
+      "id": "v1-0-2",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.040458005969412625
+    },
+    {
+      "id": "v1-0-3",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.9732909966260195
+    },
+    {
+      "id": "v1-0-4",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.5996670079184696
+    },
+    {
+      "id": "v1-0-5",
+      "first_route_correct": false,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.04766600613947958
+    },
+    {
+      "id": "v1-0-6",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.6217500049388036
+    },
+    {
+      "id": "v1-0-7",
+      "first_route_correct": true,
+      "tool_attempts": 4,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.05962500290479511
+    },
+    {
+      "id": "v1-0-8",
+      "first_route_correct": false,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.029499991796910763
+    },
+    {
+      "id": "v1-0-9",
+      "first_route_correct": true,
+      "tool_attempts": 4,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.050000002374872565
+    },
+    {
+      "id": "v1-0-10",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.06224999378900975
+    },
+    {
+      "id": "v1-0-11",
+      "first_route_correct": true,
+      "tool_attempts": 4,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.04833401180803776
+    },
+    {
+      "id": "v1-0-12",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.026541994884610176
+    },
+    {
+      "id": "v1-1-0",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.027124988264404237
+    },
+    {
+      "id": "v1-1-1",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.024708002456463873
+    },
+    {
+      "id": "v1-1-2",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.02458399103488773
+    },
+    {
+      "id": "v1-1-3",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.02533399674575776
+    },
+    {
+      "id": "v1-1-4",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.0400420103687793
+    },
+    {
+      "id": "v1-1-5",
+      "first_route_correct": false,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.049416994443163276
+    },
+    {
+      "id": "v1-1-6",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.02649999805726111
+    },
+    {
+      "id": "v1-1-7",
+      "first_route_correct": true,
+      "tool_attempts": 4,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.04475000605452806
+    },
+    {
+      "id": "v1-1-8",
+      "first_route_correct": false,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.02487500023562461
+    },
+    {
+      "id": "v1-1-9",
+      "first_route_correct": true,
+      "tool_attempts": 4,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.043832988012582064
+    },
+    {
+      "id": "v1-1-10",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.026124995201826096
+    },
+    {
+      "id": "v1-1-11",
+      "first_route_correct": true,
+      "tool_attempts": 4,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.039749997085891664
+    },
+    {
+      "id": "v1-1-12",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.04099999205209315
+    },
+    {
+      "id": "v1-2-0",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.03316700167488307
+    },
+    {
+      "id": "v1-2-1",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.026291003450751305
+    },
+    {
+      "id": "v1-2-2",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.023375003365799785
+    },
+    {
+      "id": "v1-2-3",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.025542001822032034
+    },
+    {
+      "id": "v1-2-4",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.024416993255726993
+    },
+    {
+      "id": "v1-2-5",
+      "first_route_correct": false,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.025874993298202753
+    },
+    {
+      "id": "v1-2-6",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.02258300082758069
+    },
+    {
+      "id": "v1-2-7",
+      "first_route_correct": true,
+      "tool_attempts": 4,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.06424999446608126
+    },
+    {
+      "id": "v1-2-8",
+      "first_route_correct": false,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.02679199678823352
+    },
+    {
+      "id": "v1-2-9",
+      "first_route_correct": true,
+      "tool_attempts": 4,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.043249994632788
+    },
+    {
+      "id": "v1-2-10",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.024459004634991288
+    },
+    {
+      "id": "v1-2-11",
+      "first_route_correct": true,
+      "tool_attempts": 4,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.04083299427293241
+    },
+    {
+      "id": "v1-2-12",
+      "first_route_correct": true,
+      "tool_attempts": 2,
+      "fallback": true,
+      "completed": true,
+      "latency_ms": 0.029874994652345777
+    },
+    {
+      "id": "v1-tool-failure",
+      "first_route_correct": true,
+      "tool_attempts": 5,
+      "fallback": true,
+      "completed": false,
+      "latency_ms": 0.035250006476417184
+    }
+  ],
+  "p50_ms": 0.037500001781154424,
+  "p95_ms": 0.6393270545231644
+}
