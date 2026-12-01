@@ -6,5 +6,5 @@
 | Project Codex guidance, reusable skills and reviewed work | 1 | Verified by explicit skill invocation and real SDK check | [Workflow report](phase-01.md) |
 | Explanation ratings and Gemini-backed Agentic XAI versus MentaLLaMA | 0 | Historical counts reported, final input verification blocked | [Baseline report](phase-00.md#study-provenance) |
 | FastAPI, LangGraph and durable PostgreSQL execution | 2 | Verified locally with PostgreSQL and real fixture SDK server | [Service report](phase-02.md) |
-| Coordinator, specialists, verifier and paired benchmark | 3 | Pending | Phase 3 |
+| Coordinator, specialists, verifier and paired benchmark | 3 | Offline comparison verified, live pairing partial | [Controller report](phase-03.md) |
 | Containers, Kubernetes, CI, telemetry and AWS recovery | 4–5 | Pending | Phases 4–5 |

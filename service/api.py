@@ -14,6 +14,7 @@ from service.store import JobConflict, Store
 class JobInput(BaseModel):
     text: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=4000)]
     question: Annotated[str, StringConstraints(strip_whitespace=True, min_length=1, max_length=500)]
+    controller: Literal["single", "multi"] = "single"
 
 
 class JobView(BaseModel):

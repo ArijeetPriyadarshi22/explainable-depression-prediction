@@ -33,7 +33,7 @@ async def stop(proc):
             await proc.wait()
 
 
-async def verify(work):
+async def verify(work, verify_multi=False):
     with socket.socket() as sock:
         sock.bind(("127.0.0.1", 0))
         port = sock.getsockname()[1]
@@ -72,14 +72,15 @@ async def verify(work):
                 except httpx.TransportError:
                     return False
 
-            async def submit(text, key=None):
+            async def submit(text, key=None, controller="single"):
                 key = key or uuid4().hex
-                response = await submit_raw(text, key)
+                response = await submit_raw(text, key, controller)
                 response.raise_for_status()
                 return response.json()["id"]
 
-            async def submit_raw(text, key):
-                return await client.post("/jobs", json={"text": text, "question": "Which words mattered?"},
+            async def submit_raw(text, key, controller="single"):
+                return await client.post("/jobs", json={"text": text, "question": "Which words mattered?",
+                                                         "controller": controller},
                                          headers={"Idempotency-Key": key})
 
             async def terminal(job_id):
@@ -147,6 +148,13 @@ async def verify(work):
             timings = []
             for _ in range(3):
                 timings.extend(await asyncio.gather(timing("I sleep poorly."), timing("I feel tired.")))
+            multi_verified = None
+            if verify_multi:
+                multi = await terminal(await submit("I feel tired.", controller="multi"))
+                assert multi["status"] == "succeeded", multi
+                assert multi["result"]["evidence_ids"] == ["explain_shap:1"], multi
+                assert multi["result"]["verification"] == "repaired", multi
+                multi_verified = 1
             await stop(worker)
             await stop(other)
             short = await start("service.worker", environment={**env, "XAI_ATTEMPT_LIMIT": "1"})
@@ -165,6 +173,7 @@ async def verify(work):
                 cancellation_ms=cancellation_ms, cancelled_queued=1, cancelled_inflight=1,
                 retries=exhausted["retries"], late_children=late_children, budget_violations=0,
                 timeout_cases=1, budget_stops=1, concurrent_cases=len(timings), concurrent_workers=2,
+                multi_verified=multi_verified,
                 durations_ms=timings, p50_ms=median(timings),
                 p95_ms=quantiles(timings, n=100, method="inclusive")[94],
             )
@@ -181,5 +190,9 @@ async def verify(work):
 
 
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--verify-multi", action="store_true")
     with tempfile.TemporaryDirectory() as work:
-        print(json.dumps(asyncio.run(verify(Path(work))), indent=2))
+        print(json.dumps(asyncio.run(verify(Path(work), parser.parse_args().verify_multi)), indent=2))

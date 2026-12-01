@@ -1,0 +1,1678 @@
+{
+  "mode": "deterministic providers and tools + common service graph",
+  "fixture_version": 1,
+  "work_limit": 8,
+  "per_call_seconds": 65,
+  "per_case_seconds": 240,
+  "warmups": 0,
+  "repetitions": 1,
+  "pair_order": "alternating",
+  "planned_pairs": 43,
+  "complete_pairs": 42,
+  "partial_pairs": 0,
+  "skipped": [],
+  "summary": {
+    "single": {
+      "cases": 43,
+      "completed": 42,
+      "abstained": 0,
+      "correct_first_route": 37,
+      "tool_attempts": 104,
+      "work_attempts": 240,
+      "model_attempts": 0,
+      "supported": 42,
+      "scored": 84,
+      "p50_ms": 2.4682080111233518,
+      "p95_ms": 3.663238098670263
+    },
+    "multi": {
+      "cases": 43,
+      "completed": 42,
+      "abstained": 0,
+      "correct_first_route": 43,
+      "tool_attempts": 104,
+      "work_attempts": 243,
+      "model_attempts": 0,
+      "supported": 60,
+      "scored": 60,
+      "p50_ms": 2.5424590130569413,
+      "p95_ms": 3.7150042058783583
+    }
+  },
+  "cases": [
+    {
+      "case": "v1-0-0",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 5.220457998802885,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-0",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 3.0709580023540184,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-1",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5845829950412735,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-1",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.640040998812765,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-2",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.394041992374696,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-2",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.4484589957864955,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-3",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5988749985117465,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-3",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4851670023053885,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-4",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4021249992074445,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-4",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.6072090113302693,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-5",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5576659973012283,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-5",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": false,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4829169997246936,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-6",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.507540993974544,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-6",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.475375003996305,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-7",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.48808300239034,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-7",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.499250000459142,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-8",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": false,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.3735420109005645,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-8",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.49591599276755,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-9",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 3,
+        "scored": 3
+      },
+      "verification": "repaired",
+      "latency_ms": 3.619416995206848,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-9",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.840167002636008,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-10",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.35574999533128,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-10",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 2,
+        "scored": 2
+      },
+      "verification": "repaired",
+      "latency_ms": 3.7256250070640817,
+      "work_attempts": 7,
+      "tool_attempts": 3,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-11",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 3,
+        "scored": 3
+      },
+      "verification": "repaired",
+      "latency_ms": 3.897542002960108,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-11",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.4983329969691113,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-12",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.38679199537728,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-0-12",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 2,
+        "scored": 2
+      },
+      "verification": "repaired",
+      "latency_ms": 3.3056249958463013,
+      "work_attempts": 7,
+      "tool_attempts": 3,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-0",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.514042003895156,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-0",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.3734169953968376,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-1",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.354374999413267,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-1",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5160840013995767,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-2",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5351660005981103,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-2",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4611669941805303,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-3",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.3758340103086084,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-3",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5174170004902408,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-4",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.4395830114372075,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-4",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4612090055597946,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-5",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": false,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.3979170073289424,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-5",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.499917012755759,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-6",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.468082995619625,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-6",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4682080111233518,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-7",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.340208000736311,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-7",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.485042001353577,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-8",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5096659956034273,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-8",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": false,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.5000419991556555,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-9",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.4336250100750476,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-9",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 3,
+        "scored": 3
+      },
+      "verification": "repaired",
+      "latency_ms": 3.5502910031937063,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-10",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 2,
+        "scored": 2
+      },
+      "verification": "repaired",
+      "latency_ms": 3.139082997222431,
+      "work_attempts": 7,
+      "tool_attempts": 3,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-10",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4883330042939633,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-11",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.419124986976385,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-11",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 3,
+        "scored": 3
+      },
+      "verification": "repaired",
+      "latency_ms": 3.5307499929331243,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-12",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 2,
+        "scored": 2
+      },
+      "verification": "repaired",
+      "latency_ms": 3.2578749960521236,
+      "work_attempts": 7,
+      "tool_attempts": 3,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-1-12",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4613330024294555,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-0",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.3940410028444603,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-0",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.483500007656403,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-1",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.6029589935205877,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-1",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.874375000828877,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-2",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.3964589927345514,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-2",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5424590130569413,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-3",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5329589989269152,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-3",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4587499938206747,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-4",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4023749865591526,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-4",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.466333011398092,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-5",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.4934589891927317,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-5",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": false,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4983329931274056,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-6",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.4516249977750704,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-6",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.422375007881783,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-7",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.472166990628466,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-7",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.6814589984714985,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-8",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": false,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.5005409988807514,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-8",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.4861249985406175,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-9",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 3,
+        "scored": 3
+      },
+      "verification": "repaired",
+      "latency_ms": 3.5485419939504936,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-9",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.445374997681938,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-10",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.401292003924027,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-10",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 2,
+        "scored": 2
+      },
+      "verification": "repaired",
+      "latency_ms": 3.256666997913271,
+      "work_attempts": 7,
+      "tool_attempts": 3,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-11",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 3,
+        "scored": 3
+      },
+      "verification": "repaired",
+      "latency_ms": 3.6122080055065453,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-11",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.427042000112124,
+      "work_attempts": 8,
+      "tool_attempts": 4,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-12",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.382165999733843,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-2-12",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 2,
+        "scored": 2
+      },
+      "verification": "repaired",
+      "latency_ms": 4.046749992994592,
+      "work_attempts": 7,
+      "tool_attempts": 3,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "v1-tool-failure",
+      "controller": "multi",
+      "completed": false,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 0,
+        "scored": 0
+      },
+      "verification": null,
+      "latency_ms": 1.9165410049026832,
+      "work_attempts": 3,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": "WorkFailed",
+      "calls": []
+    },
+    {
+      "case": "v1-tool-failure",
+      "controller": "single",
+      "completed": false,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 0,
+        "scored": 0
+      },
+      "verification": null,
+      "latency_ms": 2.0225420012138784,
+      "work_attempts": 3,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": "WorkFailed",
+      "calls": []
+    },
+    {
+      "case": "live-word",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 3.4622919920366257,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "live-word",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 3.1020000024000183,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "live-theme",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.658416997292079,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "live-theme",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.430624997941777,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "live-change",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 2
+      },
+      "verification": null,
+      "latency_ms": 2.539915993111208,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    },
+    {
+      "case": "live-change",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_counterfactual",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 1,
+        "scored": 1
+      },
+      "verification": "repaired",
+      "latency_ms": 2.5578330096323043,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 0,
+      "error_type": null,
+      "calls": []
+    }
+  ]
+}

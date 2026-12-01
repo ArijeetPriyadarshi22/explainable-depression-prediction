@@ -1,0 +1,243 @@
+{
+  "mode": "Gemini + real MCP + common service graph",
+  "fixture_version": 1,
+  "work_limit": 8,
+  "per_call_seconds": 65,
+  "per_case_seconds": 240,
+  "warmups": 0,
+  "repetitions": 1,
+  "pair_order": "alternating",
+  "planned_pairs": 3,
+  "complete_pairs": 1,
+  "partial_pairs": 1,
+  "skipped": [
+    {
+      "case": "live-change",
+      "reason": "insufficient minimum pair budget"
+    }
+  ],
+  "summary": {
+    "single": {
+      "cases": 2,
+      "completed": 1,
+      "abstained": 0,
+      "correct_first_route": 2,
+      "tool_attempts": 4,
+      "work_attempts": 10,
+      "model_attempts": 6,
+      "supported": 0,
+      "scored": 7
+    },
+    "multi": {
+      "cases": 2,
+      "completed": 2,
+      "abstained": 0,
+      "correct_first_route": 2,
+      "tool_attempts": 4,
+      "work_attempts": 10,
+      "model_attempts": 2,
+      "supported": 5,
+      "scored": 5
+    }
+  },
+  "cases": [
+    {
+      "case": "live-word",
+      "controller": "single",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 0,
+        "scored": 7
+      },
+      "verification": null,
+      "latency_ms": 14195.553875004407,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 3,
+      "error_type": null,
+      "calls": [
+        {
+          "reserved_tokens": 549,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 357,
+            "candidatesTokenCount": 39,
+            "totalTokenCount": 396,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 357
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 694,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 502,
+            "candidatesTokenCount": 41,
+            "totalTokenCount": 543,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 502
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 636,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 444,
+            "candidatesTokenCount": 156,
+            "totalTokenCount": 600,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 444
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "case": "live-word",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_shap",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 2,
+        "scored": 2
+      },
+      "verification": "repaired",
+      "latency_ms": 6702.813415991841,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 1,
+      "error_type": null,
+      "calls": [
+        {
+          "reserved_tokens": 636,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 444,
+            "candidatesTokenCount": 156,
+            "totalTokenCount": 600,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 444
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "case": "live-theme",
+      "controller": "multi",
+      "completed": true,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 3,
+        "scored": 3
+      },
+      "verification": "repaired",
+      "latency_ms": 11634.748874988873,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 1,
+      "error_type": null,
+      "calls": [
+        {
+          "reserved_tokens": 901,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 709,
+            "candidatesTokenCount": 168,
+            "totalTokenCount": 877,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 709
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        }
+      ]
+    },
+    {
+      "case": "live-theme",
+      "controller": "single",
+      "completed": false,
+      "abstained": false,
+      "first_route": "explain_rag",
+      "first_route_correct": true,
+      "evidence": {
+        "supported": 0,
+        "scored": 0
+      },
+      "verification": null,
+      "latency_ms": 41490.09437499626,
+      "work_attempts": 5,
+      "tool_attempts": 2,
+      "model_attempts": 3,
+      "error_type": "ExceptionGroup",
+      "calls": [
+        {
+          "reserved_tokens": 552,
+          "status": "STOP",
+          "usage": {
+            "promptTokenCount": 360,
+            "candidatesTokenCount": 42,
+            "totalTokenCount": 402,
+            "promptTokensDetails": [
+              {
+                "modality": "TEXT",
+                "tokenCount": 360
+              }
+            ],
+            "serviceTier": "standard"
+          },
+          "model_version": "gemini-3.1-flash-lite"
+        },
+        {
+          "reserved_tokens": 585,
+          "status": "generateContent transport or response failure",
+          "usage": null,
+          "model_version": null
+        },
+        {
+          "reserved_tokens": 901,
+          "status": "generateContent returned HTTP 503",
+          "usage": null,
+          "model_version": null
+        }
+      ]
+    }
+  ],
+  "model": "gemini-3.1-flash-lite",
+  "attempt_limit": 12,
+  "token_limit": 8000,
+  "max_output": 192
+}

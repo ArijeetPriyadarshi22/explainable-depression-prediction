@@ -5,12 +5,14 @@ from langgraph.graph import END, START, StateGraph
 from pydantic import BaseModel, Field
 
 from architecture.mcp_modular_agent.agent_controller import MAX_STEPS
+from service.agents import verify
 from service.runtime import EXPLANATIONS, WorkFailed
 
 
 class WorkflowState(TypedDict, total=False):
     text: str
     question: str
+    controller: str
     prediction: dict
     evidence: dict
     tried: list[str]
@@ -25,6 +27,8 @@ class Result(BaseModel):
     confidence: float = Field(ge=0, le=1)
     tools: list[str]
     explanation: str = Field(min_length=1, max_length=10000)
+    evidence_ids: list[str] = Field(default_factory=list)
+    verification: str | None = None
 
 
 def build_graph(runtime, checkpointer):
@@ -53,8 +57,13 @@ def build_graph(runtime, checkpointer):
         if not state["evidence"]:
             raise WorkFailed("no_evidence")
         answer = await runtime.perform(runtime.compute, "assemble", state)
+        ids = []
+        verification = None
+        if state.get("controller") == "multi":
+            answer, ids, verification = verify(answer, state["evidence"])
         result = Result(prediction=state["prediction"]["label"], confidence=state["prediction"]["confidence"],
-                        tools=list(state["evidence"]), explanation=answer)
+                        tools=list(state["evidence"]), explanation=answer,
+                        evidence_ids=ids, verification=verification)
         return {"result": result.model_dump()}
 
     graph = StateGraph(WorkflowState)

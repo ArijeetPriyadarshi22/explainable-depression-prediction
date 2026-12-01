@@ -69,7 +69,7 @@ class Store:
                 return row
             cursor = await db.execute("SELECT * FROM xai_jobs WHERE owner=%s AND request_key=%s", (owner, key))
             row = await cursor.fetchone()
-            if row["payload"] != payload:
+            if {"controller": "single", **row["payload"]} != {"controller": "single", **payload}:
                 raise JobConflict
             return row
 

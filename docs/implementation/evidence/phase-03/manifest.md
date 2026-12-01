@@ -1,0 +1,9 @@
+# Phase 3 evidence manifest
+
+Run `p03-local-20261201` on macOS 26.7.3 arm64, Python 3.11.9, LangGraph 1.2.25, MCP SDK 2.3.0 and PostgreSQL 17.12. Starting revision `607e50c`. Both sides used the same graph shape, four tools, legacy generator settings, attempt limit of 8 work operations, three routing decisions, case and call timeouts, one repeat per case, and alternating pair order. The live comparison additionally limited aggregate generation to 12 attempts and 8,000 reserved tokens including up to 192 generated tokens per call, with zero paid warm-ups and no provider retries.
+
+- `python -m benchmarks.paired` produces [43 paired fixture results](paired-offline.json) across the 40 deterministic cases and three held-out cases. Model and tool fixtures drive the common graph without paid calls. The held-out group was declared at the Phase 0 milestone.
+- `python -m benchmarks.paired --live` produces [paired synthetic live results](paired-live.json). The graph uses the actual local SDK server and Gemini 3.1 Flash-Lite, and its temporary SQLite ledger is shared across all model call sites. Input tokens are counted provider-side before each request. Failed requests consume their reservation. The benchmark reports cases that could not start a minimum pair.
+- `XAI_DATABASE_URL=<disposable PostgreSQL database> python scripts/verify_service.py --verify-multi` exercises the HTTP, database, graph and stdio fixture flow with multi-agent selection. [Service check](service-run.json).
+- `python -m unittest discover -s tests -v` checks specialists, abstention, budgets and compatibility.
+- Benchmark sources persist only synthetic inputs and sanitized outcomes. Outputs, prompts, model credentials and fixture event logs are excluded. [Numeric evidence](metrics.json), [Gemini rate reference](https://aistudio.google.com/docs/pricing#gemini-3.1-flash-lite).
