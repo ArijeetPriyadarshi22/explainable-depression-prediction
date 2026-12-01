@@ -1,0 +1,102 @@
+{
+  "run_id": "p01-local-20261201",
+  "environment": "macOS 26.7.3 arm64 Python 3.11.9 MCP 2.3.0",
+  "metrics": [
+    {
+      "name": "skills_applied",
+      "value": 1,
+      "unit": "skills",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 1,
+      "mode": "local",
+      "reason": null,
+      "workload": "MCP regression workflow",
+      "source": "manifest.md"
+    },
+    {
+      "name": "tasks_completed",
+      "value": 1,
+      "unit": "tasks",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 1,
+      "mode": "local",
+      "reason": null,
+      "workload": "MCP regression workflow",
+      "source": "manifest.md"
+    },
+    {
+      "name": "runtime_modules_changed",
+      "value": 1,
+      "unit": "modules",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 1,
+      "mode": "local",
+      "reason": null,
+      "workload": "MCP regression workflow",
+      "source": "manifest.md"
+    },
+    {
+      "name": "focused_tests_passed",
+      "value": 13,
+      "unit": "tests",
+      "denominator": 13,
+      "baseline": null,
+      "candidate": 13,
+      "mode": "local",
+      "reason": null,
+      "workload": "MCP regression workflow",
+      "source": "manifest.md"
+    },
+    {
+      "name": "real_stdio_checks_passed",
+      "value": 1,
+      "unit": "tests",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 1,
+      "mode": "local",
+      "reason": null,
+      "workload": "MCP regression workflow",
+      "source": "manifest.md"
+    },
+    {
+      "name": "tools_discovered",
+      "value": 4,
+      "unit": "tools",
+      "denominator": 4,
+      "baseline": null,
+      "candidate": 4,
+      "mode": "local",
+      "reason": null,
+      "workload": "MCP regression workflow",
+      "source": "manifest.md"
+    },
+    {
+      "name": "human_reviews",
+      "value": null,
+      "unit": "reviews",
+      "denominator": null,
+      "baseline": null,
+      "candidate": null,
+      "mode": "local",
+      "reason": "Not performed",
+      "workload": "MCP regression workflow",
+      "source": "manifest.md"
+    },
+    {
+      "name": "fresh_session_discovery",
+      "value": null,
+      "unit": "sessions",
+      "denominator": null,
+      "baseline": null,
+      "candidate": null,
+      "mode": "local",
+      "reason": "Not performed",
+      "workload": "MCP regression workflow",
+      "source": "manifest.md"
+    }
+  ]
+}

@@ -261,6 +261,8 @@ class MCPToolClient:
 
     async def call_tool(self, name: str, arguments: Dict[str, Any]) -> Any:
         result = await self.session.call_tool(name, arguments)
+        if getattr(result, "is_error", False):
+            raise RuntimeError(f"MCP tool {name} returned an error")
         return _extract_tool_payload(result)
 
 
