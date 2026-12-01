@@ -1,0 +1,11 @@
+mcp==2.3.0
+langgraph==1.2.25
+langgraph-checkpoint-postgres==3.2.1
+google-generativeai==0.8.6
+openai==3.61.0
+joblib==1.6.0
+numpy==2.4.6
+scikit-learn==1.9.1
+shap==0.51.0
+sentence-transformers==6.3.0
+faiss-cpu==1.16.0

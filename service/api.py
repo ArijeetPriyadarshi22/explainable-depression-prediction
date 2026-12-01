@@ -1,14 +1,16 @@
 """FastAPI submission, polling and cancellation."""
 import secrets
+from contextlib import asynccontextmanager
 from typing import Annotated, Literal
 from uuid import UUID
 
-from fastapi import Depends, FastAPI, Header, HTTPException, Response
+from fastapi import Depends, FastAPI, Header, HTTPException, Request, Response
 from fastapi.security import HTTPAuthorizationCredentials, HTTPBearer
 from pydantic import BaseModel, StringConstraints
 
 from service.config import Settings
 from service.store import JobConflict, Store
+from service.telemetry import Telemetry
 
 
 class JobInput(BaseModel):
@@ -30,7 +32,26 @@ class JobView(BaseModel):
 def create_app(settings: Settings | None = None):
     settings = settings or Settings.from_env()
     store = Store(settings.dsn)
-    app = FastAPI(title="XAI explanation jobs")
+    telemetry = Telemetry.from_env("api")
+
+    @asynccontextmanager
+    async def lifespan(app):
+        try:
+            yield
+        finally:
+            telemetry.shutdown()
+
+    app = FastAPI(title="XAI explanation jobs", lifespan=lifespan)
+
+    @app.middleware("http")
+    async def observe_http(request: Request, call_next):
+        with telemetry.observe("http") as outcome:
+            try:
+                response = await call_next(request)
+            except Exception:
+                return Response(status_code=500)
+            outcome[0] = "failed" if response.status_code >= 500 else "rejected" if response.status_code >= 400 else "ok"
+            return response
     bearer = HTTPBearer(auto_error=False)
 
     async def owner(credentials: Annotated[HTTPAuthorizationCredentials | None, Depends(bearer)]):

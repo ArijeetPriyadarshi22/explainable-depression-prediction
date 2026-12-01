@@ -121,12 +121,14 @@ async def reserve(db, job_id, limit, retry):
 
 
 async def finish(db, job_id, status, result=None, error=None):
-    await db.execute("""
+    cursor = await db.execute("""
         UPDATE xai_jobs SET
             status = CASE WHEN cancel_requested THEN 'cancelled'
                 WHEN deadline <= statement_timestamp() THEN 'timed_out' ELSE %s END,
             result = CASE WHEN NOT cancel_requested AND deadline > statement_timestamp() THEN %s::jsonb END,
             error = CASE WHEN cancel_requested THEN NULL
                 WHEN deadline <= statement_timestamp() THEN 'deadline' ELSE %s END
-        WHERE id=%s AND status='running'
+        WHERE id=%s AND status='running' RETURNING status
         """, (status, Jsonb(result) if result is not None else None, error, job_id))
+    row = await cursor.fetchone()
+    return row["status"] if row else "failed"

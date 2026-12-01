@@ -1,0 +1,17 @@
+**
+!Dockerfile
+!deploy/
+!deploy/containers/
+!deploy/containers/*.txt
+!architecture/
+!architecture/**
+!shared/
+!shared/**
+!service/
+!service/**
+!benchmarks/
+!benchmarks/mcp_service_fixture.py
+**/__pycache__/
+**/*.py[cod]
+shared/training_examples.py
+shared/depression_model_backup.py

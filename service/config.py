@@ -16,9 +16,9 @@ class Settings:
     fake_provider: bool = False
 
     @classmethod
-    def from_env(cls):
-        tokens = json.loads(os.environ["XAI_API_TOKENS"])
-        if (not isinstance(tokens, dict) or not tokens
+    def from_env(cls, *, api=True):
+        tokens = json.loads(os.environ["XAI_API_TOKENS"]) if api else {}
+        if api and (not isinstance(tokens, dict) or not tokens
                 or any(not isinstance(secret, str) or not secret or not isinstance(owner, str) or not owner
                        for secret, owner in tokens.items())):
             raise ValueError("XAI_API_TOKENS must map nonempty bearer tokens to owner names")

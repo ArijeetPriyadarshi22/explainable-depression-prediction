@@ -11,6 +11,7 @@ from service.config import Settings
 from service.graph import build_graph
 from service.runtime import Runtime, WorkFailed
 from service.store import LimitReached, Store, finish
+from service.telemetry import Telemetry
 
 
 async def watch_cancel(db, job_id, poll):
@@ -32,8 +33,7 @@ async def execute(settings, saver, db, job):
         return await graph.ainvoke(None if snapshot.next else job["payload"], config, durability="sync")
 
     if job["cancel_requested"] or job["remaining"] <= 0:
-        await finish(db, job["id"], "timed_out", error="deadline")
-        return
+        return await finish(db, job["id"], "timed_out", error="deadline")
 
     status, result, error = "failed", None, "execution_failed"
     work = asyncio.create_task(run())
@@ -60,7 +60,7 @@ async def execute(settings, saver, db, job):
             if not task.done():
                 task.cancel()
         await asyncio.gather(work, monitor, return_exceptions=True)
-    await finish(db, job["id"], status, result, error)
+    return await finish(db, job["id"], status, result, error)
 
 
 async def serve(settings, migrate_only=False):
@@ -79,19 +79,24 @@ async def serve(settings, migrate_only=False):
         loop = asyncio.get_running_loop()
         for sig in (signal.SIGTERM, signal.SIGINT):
             loop.add_signal_handler(sig, task.cancel)
+        telemetry = Telemetry.from_env("worker")
         try:
             while True:
                 async with store.claim() as (db, job):
                     if job:
-                        await execute(settings, saver, db, job)
+                        with telemetry.observe("job") as outcome:
+                            status = await execute(settings, saver, db, job)
+                            outcome[0] = "ok" if status == "succeeded" else status
                         continue
                 await asyncio.sleep(settings.poll)
         except asyncio.CancelledError:
             pass
+        finally:
+            telemetry.shutdown()
 
 
 if __name__ == "__main__":
     logging.basicConfig(level=logging.WARNING)
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--migrate", action="store_true")
-    asyncio.run(serve(Settings.from_env(), parser.parse_args().migrate))
+    asyncio.run(serve(Settings.from_env(api=False), parser.parse_args().migrate))

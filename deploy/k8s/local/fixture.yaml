@@ -1,0 +1,11 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: xai-worker
+spec:
+  template:
+    spec:
+      containers:
+        - name: worker
+          env:
+            - {name: XAI_TEST_PROFILE, value: "1"}

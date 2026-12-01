@@ -1,0 +1,48 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: xai-worker
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: xai-worker}
+  template:
+    metadata:
+      labels: {app: xai-worker}
+    spec:
+      serviceAccountName: xai-runtime
+      automountServiceAccountToken: false
+      terminationGracePeriodSeconds: 30
+      securityContext:
+        runAsNonRoot: true
+        fsGroup: 10001
+        seccompProfile: {type: RuntimeDefault}
+      containers:
+        - name: worker
+          image: xai-worker:unconfigured
+          env:
+            - name: XAI_DATABASE_URL
+              valueFrom:
+                secretKeyRef: {name: xai-worker-secrets, key: database-url}
+            - name: GOOGLE_API_KEY
+              valueFrom:
+                secretKeyRef: {name: xai-worker-secrets, key: google-api-key, optional: true}
+            - name: XAI_OTLP_ENDPOINT
+              valueFrom:
+                configMapKeyRef: {name: xai-observability, key: otlp-endpoint, optional: true}
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: {drop: ["ALL"]}
+          volumeMounts:
+            - {name: scratch, mountPath: /tmp}
+          resources:
+            requests: {cpu: 200m, memory: 256Mi}
+            limits: {cpu: "1", memory: 1536Mi}
+          readinessProbe:
+            exec: {command: ["python", "-m", "service.health"]}
+            timeoutSeconds: 4
+            periodSeconds: 5
+      volumes:
+        - name: scratch
+          emptyDir: {sizeLimit: 512Mi}

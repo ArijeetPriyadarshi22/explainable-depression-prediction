@@ -1,0 +1,9 @@
+{
+  "mode": "local OTLP HTTP/protobuf",
+  "spans": 4,
+  "metric_points": 8,
+  "signal_events": 12,
+  "failed_spans": 2,
+  "markers": 2,
+  "marker_leaks": 0
+}

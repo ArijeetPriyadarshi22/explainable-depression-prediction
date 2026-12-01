@@ -28,8 +28,6 @@ from sklearn.preprocessing import normalize
 from sklearn.linear_model import LogisticRegression
 import joblib
 
-from shared.training_examples import PARAGRAPHS as TRAINING_EXAMPLES
-
 logger = logging.getLogger(__name__)
 
 # ── Config ────────────────────────────────────────────────────────────
@@ -117,7 +115,7 @@ def _training_fingerprint(rows: List[dict]) -> str:
     return hashlib.sha256(payload.encode("utf-8")).hexdigest()
 
 
-def _load_cached_model(fingerprint: str) -> bool:
+def _load_cached_model(fingerprint: Optional[str]) -> bool:
     global _vectorizer, _classifier
     global LABEL_MAP, _idx_to_label, _label_to_idx
     global _train_matrix, _centroids, _centroid_diffs
@@ -131,7 +129,7 @@ def _load_cached_model(fingerprint: str) -> bool:
         logger.warning("Failed to load cached model: %s", exc)
         return False
 
-    if data.get("fingerprint") != fingerprint:
+    if fingerprint is not None and data.get("fingerprint") != fingerprint:
         return False
 
     _vectorizer = data.get("vectorizer")
@@ -181,13 +179,20 @@ def load():
     if _vectorizer is not None and _centroids is not None:
         return
 
-    fingerprint = _training_fingerprint(TRAINING_EXAMPLES)
+    if os.getenv("XAI_CACHE_ONLY") == "1":
+        if not _load_cached_model(None):
+            raise RuntimeError("The packaged XAI model cache could not be loaded.")
+        return
+
+    from shared.training_examples import PARAGRAPHS as training_examples
+
+    fingerprint = _training_fingerprint(training_examples)
     if _load_cached_model(fingerprint):
         return
 
     texts: List[str] = []
     labels: List[str] = []
-    for row in TRAINING_EXAMPLES:
+    for row in training_examples:
         text = (row.get("text") or "").strip()
         label = _normalize_label(row.get("severity") or row.get("label") or "")
         if not text or label == "unknown":
