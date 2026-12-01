@@ -1,5 +1,9 @@
 # Explainable Depression Prediction — Multi-Use-Case Bot
 
+## Engineering service
+
+The asynchronous FastAPI service runs the explanation workflow through LangGraph and PostgreSQL. The [architecture and operations guide](docs/implementation/operations.md) covers setup, configuration and benchmark reproduction. The [implementation index](docs/implementation/index.md) links to the verified phase results and current limitations.
+
 ## Folder Structure
 
 ```

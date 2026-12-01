@@ -1,0 +1,10 @@
+{
+  "xai-api:local": {
+    "image_id": "sha256:e3fb94ac462ea2d15f631ebc90483ad2059411ad5708ef87864dd71b57361e9a",
+    "size_bytes": 60241620
+  },
+  "xai-worker:local": {
+    "image_id": "sha256:ecbfd34da38ccbb62cec5425660ef7806f61294ac0c80052e750129608540e8b",
+    "size_bytes": 581193209
+  }
+}

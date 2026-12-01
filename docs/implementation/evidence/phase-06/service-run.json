@@ -1,0 +1,27 @@
+{
+  "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+  "recovery_ms": 3789.2704580008285,
+  "recovery_success": 1,
+  "recovery_attempts": 1,
+  "cancellation_ms": 229.88112500752322,
+  "cancelled_queued": 1,
+  "cancelled_inflight": 1,
+  "retries": 1,
+  "late_children": 0,
+  "budget_violations": 0,
+  "timeout_cases": 1,
+  "budget_stops": 1,
+  "concurrent_cases": 6,
+  "concurrent_workers": 2,
+  "multi_verified": 1,
+  "durations_ms": [
+    3296.9084579963237,
+    4858.466707999469,
+    4079.7410830127774,
+    4216.972416994395,
+    4440.957042010268,
+    4441.272582989768
+  ],
+  "p50_ms": 4328.9647295023315,
+  "p95_ms": 4754.168176747044
+}
