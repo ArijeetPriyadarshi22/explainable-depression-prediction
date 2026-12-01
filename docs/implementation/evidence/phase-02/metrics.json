@@ -1,0 +1,127 @@
+{
+  "run_id": "p02-local-20261201",
+  "environment": "macOS 26.7.3 arm64 Python 3.11.9 PostgreSQL 17.12",
+  "metrics": [
+    {
+      "name": "recovery_ms",
+      "value": 2622.3059999902034,
+      "unit": "ms",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 2622.3059999902034,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "recovery_success",
+      "value": 1,
+      "unit": "jobs",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 1,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "cancellation_ms",
+      "value": 71.46241600275971,
+      "unit": "ms",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 71.46241600275971,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "cancelled_queued",
+      "value": 1,
+      "unit": "jobs",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 1,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "late_children",
+      "value": 0,
+      "unit": "processes",
+      "denominator": 2,
+      "baseline": null,
+      "candidate": 0,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "retries",
+      "value": 1,
+      "unit": "attempts",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 1,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "budget_violations",
+      "value": 0,
+      "unit": "violations",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 0,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "timeout_cases",
+      "value": 1,
+      "unit": "jobs",
+      "denominator": 1,
+      "baseline": null,
+      "candidate": 1,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "concurrent_cases",
+      "value": 6,
+      "unit": "jobs",
+      "denominator": 6,
+      "baseline": null,
+      "candidate": 6,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "p50_ms",
+      "value": 2660.3884375072084,
+      "unit": "ms",
+      "denominator": 6,
+      "baseline": null,
+      "candidate": 2660.3884375072084,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    },
+    {
+      "name": "p95_ms",
+      "value": 3389.4600104940764,
+      "unit": "ms",
+      "denominator": 6,
+      "baseline": null,
+      "candidate": 3389.4600104940764,
+      "mode": "real FastAPI/Uvicorn + PostgreSQL + LangGraph + stdio SDK fixture, fake provider",
+      "workload": "synthetic service integration",
+      "source": "service-run.json"
+    }
+  ]
+}

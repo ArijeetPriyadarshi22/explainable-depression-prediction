@@ -15,7 +15,7 @@ import json
 import logging
 import os
 import sys
-from contextlib import asynccontextmanager
+from contextlib import asynccontextmanager, nullcontext
 from threading import Thread
 from typing import Any, Dict, List
 
@@ -222,7 +222,7 @@ def _fallback_prediction(user_text: str) -> Dict[str, Any]:
 
 
 @asynccontextmanager
-async def _stdio_mcp_session():
+async def _stdio_mcp_session(server_module="architecture.mcp_modular_agent.mcp_server", *, quiet=False):
     try:
         from mcp import ClientSession
         from mcp.client.stdio import StdioServerParameters, stdio_client
@@ -234,14 +234,15 @@ async def _stdio_mcp_session():
 
     params = StdioServerParameters(
         command=sys.executable,
-        args=["-m", "architecture.mcp_modular_agent.mcp_server"],
+        args=["-m", server_module],
         cwd=_project_root(),
         env=_server_env(),
     )
-    async with stdio_client(params) as (read_stream, write_stream):
-        async with ClientSession(read_stream, write_stream) as session:
-            await session.initialize()
-            yield session
+    with (open(os.devnull, "w") if quiet else nullcontext(sys.stderr)) as errlog:
+        async with stdio_client(params, errlog=errlog) as (read_stream, write_stream):
+            async with ClientSession(read_stream, write_stream) as session:
+                await session.initialize()
+                yield session
 
 
 class MCPToolClient:
