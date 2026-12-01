@@ -1,0 +1,40 @@
+{
+  "mode": "local Kubernetes kind, synthetic tools and provider",
+  "kubernetes": "v1.37.0",
+  "images": {
+    "xai-api:local": {
+      "size_bytes": 60241620,
+      "image_id": "sha256:e3fb94ac462ea2d15f631ebc90483ad2059411ad5708ef87864dd71b57361e9a"
+    },
+    "xai-worker:local": {
+      "size_bytes": 581193209,
+      "image_id": "sha256:ecbfd34da38ccbb62cec5425660ef7806f61294ac0c80052e750129608540e8b"
+    }
+  },
+  "ready_replicas": {
+    "xai-api": 1,
+    "xai-worker": 1
+  },
+  "migration_seconds": 22.60467291700479,
+  "pod_restarts": 0,
+  "rollout_seconds": 11.287840165998205,
+  "rbac": {
+    "checked": 7,
+    "expected": 7
+  },
+  "load": {
+    "submitted": 6,
+    "completed": 6,
+    "concurrent": 6,
+    "timings_ms": [
+      7937.776875012787,
+      12623.440665993257,
+      17074.843666996458,
+      25230.744249987765,
+      30932.981167003163,
+      21314.51924999419
+    ],
+    "p50_ms": 19194.681458495324,
+    "p95_ms": 29507.421937749317
+  }
+}

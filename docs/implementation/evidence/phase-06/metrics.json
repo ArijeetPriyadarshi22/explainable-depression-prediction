@@ -169,6 +169,90 @@
       "workload": "release rebuild",
       "source": "images.json",
       "reason": null
+    },
+    {
+      "name": "kind_ready_deployments",
+      "value": 2,
+      "unit": "deployments",
+      "denominator": 2,
+      "baseline": null,
+      "candidate": 2,
+      "workload": "final six-job local rollout",
+      "mode": "local Kubernetes kind, synthetic tools and provider",
+      "source": "kubernetes.json",
+      "reason": null
+    },
+    {
+      "name": "kind_rollout",
+      "value": 11.287840165998205,
+      "unit": "seconds",
+      "denominator": 2,
+      "baseline": null,
+      "candidate": 11.287840165998205,
+      "workload": "final six-job local rollout",
+      "mode": "local Kubernetes kind, synthetic tools and provider",
+      "source": "kubernetes.json",
+      "reason": null
+    },
+    {
+      "name": "kind_rbac",
+      "value": 7,
+      "unit": "checks",
+      "denominator": 7,
+      "baseline": null,
+      "candidate": 7,
+      "workload": "final six-job local rollout",
+      "mode": "local Kubernetes kind, synthetic tools and provider",
+      "source": "kubernetes.json",
+      "reason": null
+    },
+    {
+      "name": "kind_load_completed",
+      "value": 6,
+      "unit": "jobs",
+      "denominator": 6,
+      "baseline": null,
+      "candidate": 6,
+      "workload": "final six-job local rollout",
+      "mode": "local Kubernetes kind, synthetic tools and provider",
+      "source": "kubernetes.json",
+      "reason": null
+    },
+    {
+      "name": "kind_load_p50",
+      "value": 19194.681458495324,
+      "unit": "ms",
+      "denominator": 6,
+      "baseline": null,
+      "candidate": 19194.681458495324,
+      "workload": "final six-job local rollout",
+      "mode": "local Kubernetes kind, synthetic tools and provider",
+      "source": "kubernetes.json",
+      "reason": null
+    },
+    {
+      "name": "kind_load_p95",
+      "value": 29507.421937749317,
+      "unit": "ms",
+      "denominator": 6,
+      "baseline": null,
+      "candidate": 29507.421937749317,
+      "workload": "final six-job local rollout",
+      "mode": "local Kubernetes kind, synthetic tools and provider",
+      "source": "kubernetes.json",
+      "reason": null
+    },
+    {
+      "name": "kind_restarts",
+      "value": 0,
+      "unit": "restarts",
+      "denominator": 4,
+      "baseline": null,
+      "candidate": 0,
+      "workload": "final six-job local rollout",
+      "mode": "local Kubernetes kind, synthetic tools and provider",
+      "source": "kubernetes.json",
+      "reason": null
     }
   ]
 }

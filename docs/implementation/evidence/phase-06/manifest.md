@@ -7,5 +7,6 @@ Run `p06-local-20261201` on macOS 26.7.3 arm64, Python 3.11.9, PostgreSQL 17.12,
 - `python -m scripts.verify_telemetry` produced [final OTLP evidence](telemetry.json).
 - `actionlint .github/workflows/ci.yml .github/workflows/staging.yml`, `shellcheck deploy/staging_release.sh`, `terraform fmt -check -recursive`, `terraform validate`, `terraform test` and Kubernetes server dry-run for the AWS overlay passed locally.
 - `docker build --target api -t xai-api:local .` and the matching worker command rebuild the release artifacts. [Image IDs and sizes](images.json) were captured locally. The worker model smoke passes a synthetic string with networking disabled.
+- The rebuilt images were loaded into kind and deployed in a fresh disposable namespace. `python scripts/verify_local_k8s.py --context kind-xai-stage` produced [final rollout evidence](kubernetes.json).
 - Phase 0 and Phase 3 live evidence remains tied to the reports and is reused. No fresh paid calls occurred in this phase.
 - [Normalized metrics](metrics.json), [release review](../../phase-06.md), and [implementation index](../../index.md).
